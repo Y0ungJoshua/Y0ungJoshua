@@ -1,8 +1,17 @@
-![Josué Oliveros, @Y0ungJoshua. Desarrollo web, Python y Linux.](./banner.png)
+<picture>
+  <source media="(prefers-reduced-motion: no-preference)" srcset="./banner.gif">
+  <img src="./banner.png" alt="Josué Oliveros, @Y0ungJoshua. Desarrollo web, Python y Linux.">
+</picture>
 
-Estudio Ingeniería Civil en Computación en la Universidad Tecnológica Metropolitana (UTEM). Aquí comparto mis proyectos de desarrollo web y Python.
+Soy estudiante de **quinto año de Ingeniería Civil en Computación, mención Informática** en la Universidad Tecnológica Metropolitana (UTEM).
 
 **[LinkedIn](https://www.linkedin.com/in/josu%C3%A9-oliveros-3ab472372/)**
+
+## Tecnologías con las que he trabajado
+
+- **Desarrollo web** · `HTML`, `JavaScript`, `Node.js`
+- **Lenguajes** · `C`, `C++`, `Python`
+- **Contenedores** · `Docker`
 
 ## Proyectos destacados
 
